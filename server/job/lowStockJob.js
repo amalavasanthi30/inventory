@@ -7,7 +7,7 @@ export const startLowStockJob = () => {
 
     cron.schedule("40 16 * * *", async () => {
 
-        console.log("Running daily low stock email job...");
+        console.log("Running daily low stock email job..");
 
         try {
             const result = await sendLowStockEmailNotification();
